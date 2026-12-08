@@ -61,6 +61,21 @@ This structure supports cross-functional analysis across delivery operations, fl
 
 ![Data Model](Screenshots/Data%20Model.png)
 
+## Data Cleaning and Transformation
+
+Power Query was used to prepare the logistics datasets for data modeling, analysis, and visualization in Power BI.
+
+The data preparation process included:
+
+- Importing operational datasets from Microsoft Excel.
+- Navigating and selecting relevant source tables.
+- Promoting the first row to column headers.
+- Assigning appropriate data types to support accurate calculations and analysis.
+- Applying duplicate removal to the delivery events table to reduce the risk of inaccurate delivery metrics.
+- Extracting date values in the driver monthly metrics table to support time-based performance analysis.
+
+These transformations prepared the datasets for relational modeling, DAX calculations, and interactive performance reporting.
+
 ## Dashboard Pages
 The dashboard consists of seven interactive pages:
 - Executive Overview: High-level operational KPIs and performance summary.
