@@ -423,6 +423,12 @@ The findings should therefore be interpreted within the context of the supplied 
     |-- Logistics Dashboard Power BI.pbix
     |-- README.md
 
+## Data Availability and Confidentiality
+
+The underlying dataset and Power BI project file are not publicly available due to data confidentiality and distribution restrictions.
+
+This repository serves as a portfolio case study, showcasing the dashboard design, analytical methodology, selected DAX calculations, business insights, and recommendations without distributing the underlying dataset.
+
 ## Conclusion
 
 This project demonstrates how Power BI can transform interconnected logistics datasets into a comprehensive business intelligence solution.
