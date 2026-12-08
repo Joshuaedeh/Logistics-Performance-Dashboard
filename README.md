@@ -40,6 +40,26 @@ The project uses a logistics dataset obtained from a previous capstone project, 
 | Truck utilization metrics | Fleet utilization analysis |
 | Trucks | Truck information |
 
+## Data Modeling
+
+A relational data model consisting of 15 interconnected tables was developed in Power BI to support comprehensive logistics performance analysis.
+
+The model follows a fact constellation architecture, integrating multiple operational fact tables with shared dimension tables.
+
+### Modeling Techniques
+
+- Fact and dimension table organization.
+- One-to-many relationship management.
+- Active and inactive relationships.
+- Dedicated Calendar table for time-based analysis.
+- Integration of multiple operational datasets.
+- DAX-based measures for performance monitoring and KPI development.
+
+This structure supports cross-functional analysis across delivery operations, fleet utilization, driver performance, maintenance, safety, customer operations, and trip and route performance.
+
+### Data Model Preview
+
+![Data Model](Screenshots/Data%20Model.png)
 
 ## Dashboard Pages
 The dashboard consists of seven interactive pages:
