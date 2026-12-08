@@ -12,6 +12,35 @@ The project transforms operational data into actionable insights that support be
 - Examine customer and facility performance.
 - Analyze trip, route, fuel, and distance metrics.
 
+## Dataset Description
+The project uses a logistics dataset obtained from a previous capstone project, covering operational activities from January 1, 2022, to September 26, 2024.
+
+- **Original file format:** Microsoft Excel
+- **Reporting period:** January 2022 – September 2024
+- **Data model:** 15 tables
+- **Business domain:** Logistics and transportation
+
+### Data Model Tables
+
+| Table | Analytical purpose |
+|---|---|
+| Calendar | Date-based and time-series analysis |
+| Customers | Customer performance analysis |
+| Delivery_events | Delivery performance and event tracking |
+| Driver monthly metrics | Monthly driver performance analysis |
+| Drivers | Driver information |
+| Facilities | Facility-level analysis |
+| Fuel Purchases | Fuel consumption and expenditure analysis |
+| Loads | Load and shipment analysis |
+| Maintenance Records | Vehicle maintenance analysis |
+| Routes | Route performance analysis |
+| Safety incidents | Operational safety analysis |
+| Trailers | Trailer information |
+| Trips | Trip and transportation analysis |
+| Truck utilization metrics | Fleet utilization analysis |
+| Trucks | Truck information |
+
+
 ## Dashboard Pages
 The dashboard consists of seven interactive pages:
 - Executive Overview: High-level operational KPIs and performance summary.
